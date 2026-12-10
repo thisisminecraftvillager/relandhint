@@ -8,8 +8,8 @@ You need Python 3.10+, Google Chrome and an internet connection (the tool reads 
 
 1. Get the code and start the backend:
    ```
-   git clone <this-repository-url>
-   cd <repository-folder>/relandhint/backend
+   git clone https://github.com/thisisminecraftvillager/relandhint.git
+   cd relandhint/relandhint/backend
    pip install -r requirements.txt
    python train.py        # about 20 seconds, creates the model for your scikit-learn version
    python server.py       # leave this window open
