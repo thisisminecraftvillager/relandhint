@@ -1,0 +1,5 @@
+test rows 6916, bot 709 (10.3%), 2024-09-24 .. 2026-05-31
+trained on all reverts       {'all': 0.752, 'bot': 0.641, 'human': 0.756}
+trained on non-bot reverts   {'all': 0.754, 'bot': 0.646, 'human': 0.757}
+bot AUC 95% bootstrap interval [0.598 0.678]
+test rows from 2026: 1977, bot share 0.140, AUC non-bot 0.761, AUC bot 0.620

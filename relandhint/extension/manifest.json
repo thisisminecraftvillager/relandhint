@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "RelandHint",
+  "version": "0.1.0",
+  "description": "On a Chromium Gerrit revert, shows an early estimate of whether the revert will be relanded.",
+  "permissions": [],
+  "host_permissions": ["http://127.0.0.1:5057/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://chromium-review.googlesource.com/c/*/+/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

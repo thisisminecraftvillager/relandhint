@@ -1,0 +1,23 @@
+{
+ "heldout_chronological_roc_auc": 0.7522,
+ "train_rows_eval": 27660,
+ "test_rows_eval": 6916,
+ "base_rate_all": 0.4304,
+ "features": [
+  "lines_added",
+  "lines_deleted",
+  "total_churn",
+  "files_changed",
+  "max_file_churn",
+  "avg_lines_per_file",
+  "day_of_week",
+  "hour_of_day",
+  "is_weekend",
+  "is_business_hours",
+  "time_to_revert_hours",
+  "revert_message_length",
+  "same_author_revert",
+  "log_total_churn",
+  "log_time_to_revert"
+ ]
+}
