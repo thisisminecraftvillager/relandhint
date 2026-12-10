@@ -15,7 +15,7 @@ You need Python 3.10+, Google Chrome and an internet connection (the tool reads 
    python server.py       # leave this window open
    ```
    Open http://127.0.0.1:5057/health in a browser. It should show `{"ok": true}`.
-2. Load the extension: open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder `relandhint/extension`.
+2. Load the extension: open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder `relandhint/relandhint/extension`.
 3. Open one of these reverts in Chrome. The badge appears in the lower right corner after a second or two:
 
    | Change | Title | Estimate we saw (approx.) |
